@@ -26,17 +26,7 @@ uses
   Spin,
   ColorBox,
   EditBtn,
-  PrintersDlgs,
-  printer4lazarus,
-  LfmToLrjGenerator,
-  RichMemo,
-  SpellChecker,
-  Translate,
-  ConfigManager,
-  AppDialogs,
-  FormGrip,
-  LocalizeMenu,
-  TagEdit;
+  LfmToLrjGenerator;
 
 var
   Generator: TLfmToLrjGenerator;
@@ -50,11 +40,10 @@ begin
     TOpenDialog, TPageControl, TPanel, TPopupMenu, TSaveDialog, TSelectDirectoryDialog, TShape, TSpeedButton,
     TSplitter, TStatusBar, TStringGrid, TTabSheet, TImageList, TGroupBox, TButton, TCheckBox, TSpinEdit,
     TEditButton, TScrollBox, TComboBox, TCheckListBox, TValueListEditor, TFontDialog, TTimer, TFlowPanel,
-    TTrayIcon, TColorBox, TTrackBar, TColorDialog, TRadioGroup, TTabControl, TPageSetupDialog, TPrintDialog,
-
+    TTrayIcon, TColorBox, TTrackBar, TColorDialog, TRadioGroup, TTabControl
 
     // Third-party components
-    TRichMemo, TSpellChecker, TTranslate, TConfigManager, TAppDialogs, TFormGrip, TTagEdit, TLocalizeMenu]);
+    ]);
 
   ExitCode := 0;
 

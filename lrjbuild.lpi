@@ -58,24 +58,6 @@
     </RunParams>
     <RequiredPackages>
       <Item>
-        <PackageName Value="Printer4Lazarus"/>
-      </Item>
-      <Item>
-        <PackageName Value="tageditpackage"/>
-      </Item>
-      <Item>
-        <PackageName Value="translator"/>
-      </Item>
-      <Item>
-        <PackageName Value="designkit"/>
-      </Item>
-      <Item>
-        <PackageName Value="richkit"/>
-      </Item>
-      <Item>
-        <PackageName Value="richmemopackage"/>
-      </Item>
-      <Item>
         <PackageName Value="LCL"/>
       </Item>
     </RequiredPackages>
