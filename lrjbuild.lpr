@@ -73,4 +73,10 @@ begin
       LfmFileName := string.Empty;
     end;
   end;
+
+  {$IFDEF DEBUG}
+  WriteLn;
+  WriteLn('Press Enter to exit...');
+  ReadLn;
+  {$ENDIF}
 end.

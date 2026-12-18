@@ -60,21 +60,13 @@ type
 implementation
 
 type
-  TLRJComponent = class(TComponent)
-  public
-    procedure SetDesigning(Value: boolean);
-  end;
+  TComponentAccess = class(TComponent);
 
   // Adds the missing QWord support required by newer FPC versions.
   TLRJObjectWriter = class(TLRSObjectWriter)
   public
     procedure WriteUInt64(Value: QWord); override;
   end;
-
-procedure TLRJComponent.SetDesigning(Value: boolean);
-begin
-  inherited SetDesigning(Value);
-end;
 
 procedure TLRJObjectWriter.WriteUInt64(Value: QWord);
 begin
@@ -367,7 +359,7 @@ begin
       // Create the root component in design-time mode.
       Component := RootClass.NewInstance as TComponent;
       Component.Create(nil);
-      TLRJComponent(Component).SetDesigning(True);
+      TComponentAccess(Pointer(Component)).SetDesigning(True);
 
       BinStream.Position := 0;
 
